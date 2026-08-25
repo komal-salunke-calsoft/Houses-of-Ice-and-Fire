@@ -1,0 +1,33 @@
+HOUSES OF ICE AND FIRE
+============================================================
+
+1. House: House Algood
+   Region: The Westerlands
+------------------------------------------------------------
+2. House: House Allyrion of Godsgrace
+   Region: Dorne
+------------------------------------------------------------
+3. House: House Amber
+   Region: The North
+------------------------------------------------------------
+4. House: House Ambrose
+   Region: The Reach
+------------------------------------------------------------
+5. House: House Appleton of Appleton
+   Region: The Reach
+------------------------------------------------------------
+6. House: House Arryn of Gulltown
+   Region: The Vale
+------------------------------------------------------------
+7. House: House Arryn of the Eyrie
+   Region: The Vale
+------------------------------------------------------------
+8. House: House Ashford of Ashford
+   Region: The Reach
+------------------------------------------------------------
+9. House: House Ashwood
+   Region: The North
+------------------------------------------------------------
+10. House: House Baelish of Harrenhal
+   Region: The Riverlands
+------------------------------------------------------------
